@@ -1,0 +1,6 @@
+{
+  "name": "Vizin",
+  "description": "Encontre imóveis para alugar de diversas imobiliárias da região em um só lugar, com avaliações reais de moradores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
